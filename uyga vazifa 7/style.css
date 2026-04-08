@@ -1,0 +1,36 @@
+header,section,nav,footer,aside {
+    border: 1px solid black;
+  max-width: 1200px;
+}
+header {
+    background-color: lightblue;
+
+}
+nav {
+    background-color: yellowgreen;
+}
+section {
+    background-color: yellow;
+    width: 800px;
+}
+footer {
+    background-color: red;
+    text-align: center;
+}
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+aside {
+    background-color: lightgray;
+    width: 400px;
+    height: 400px;
+    margin-right: 1200px;
+    margin-bottom: 100px;
+}
+main {
+    display: flex;
+    justify-content: space-between;
+}
